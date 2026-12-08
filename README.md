@@ -4,7 +4,7 @@ Windows desktop software for positron annihilation spectroscopy (PAS) data analy
 
 This repository distributes a **compiled Windows executable**. Source code is not included; it is available from the author on request.
 
-**Download:** [latest Release](https://github.com/fluidlight/pls/releases/latest) (`PLS2026-v1.0.2-windows.zip`)
+**Download:** [latest Release](https://github.com/fluidlight/pls/releases/latest) (`PLS2026-v1.0.3-windows.zip`)
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed since v1.0.1.
 
