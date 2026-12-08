@@ -39,7 +39,7 @@ The public Windows build ships DeLTA and SIGMA only. It does not include the leg
 
 ## Install and run
 
-1. From [Releases](https://github.com/fluidlight/pls/releases), download `PLS2026-v1.0.2-windows.zip`.
+1. From [Releases](https://github.com/fluidlight/pls/releases), download `PLS2026-v1.0.3-windows.zip`.
 2. Unzip the archive to a local folder (for example `C:\PLS2026`). Do not run the program from inside the zip file.
 3. Open the unzipped `PLS2026` folder and double-click **`PLS2026.exe`**.
 
